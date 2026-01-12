@@ -1,0 +1,156 @@
+.border-border {
+  border-color: hsl(var(--border));
+}
+
+.bg-background {
+  background-color: hsl(var(--background));
+}
+
+.text-foreground {
+  color: hsl(var(--foreground));
+}
+
+.text-foreground\/60 {
+  color: hsl(var(--foreground) / 0.6);
+}
+
+.bg-primary {
+  background-color: hsl(var(--primary));
+}
+
+.text-primary-foreground {
+  color: hsl(var(--primary-foreground));
+}
+
+.border-input {
+  border-color: hsl(var(--input));
+}
+
+.bg-card {
+  background-color: hsl(var(--card));
+}
+
+.text-card-foreground {
+  color: hsl(var(--card-foreground));
+}
+
+.bg-muted {
+  background-color: hsl(var(--muted));
+}
+
+.text-muted-foreground {
+  color: hsl(var(--muted-foreground));
+}
+
+.bg-accent {
+  background-color: hsl(var(--accent));
+}
+
+.text-accent-foreground {
+  color: hsl(var(--accent-foreground));
+}
+
+.prose {
+  max-width: 65ch;
+}
+
+.prose.prose-slate {
+  color: hsl(var(--foreground));
+}
+
+.prose.prose-slate h1 {
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-top: 0;
+  margin-bottom: 2rem;
+}
+
+.prose.prose-slate h2 {
+  font-size: 1.875rem;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.prose.prose-slate h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.prose.prose-slate h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-top: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.prose.prose-slate p {
+  margin-top: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.prose.prose-slate ul {
+  margin-top: 1.25rem;
+  margin-bottom: 1.25rem;
+  padding-left: 1.625rem;
+}
+
+.prose.prose-slate li {
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.prose.prose-slate code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.875rem;
+  background-color: hsl(var(--muted));
+  padding: 0.125rem 0.25rem;
+  border-radius: 0.25rem;
+}
+
+.prose.prose-slate pre {
+  margin-top: 1.25rem;
+  margin-bottom: 1.25rem;
+  background-color: hsl(var(--muted));
+  padding: 1rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+}
+
+.prose.prose-slate pre code {
+  background-color: transparent;
+  padding: 0;
+}
+
+.prose.prose-slate a {
+  color: hsl(var(--primary));
+  text-decoration: underline;
+}
+
+.prose.prose-slate strong {
+  font-weight: 600;
+}
+
+.prose.prose-slate hr {
+  border-color: hsl(var(--border));
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+}
+
+.prose.prose-slate blockquote {
+  font-weight: 500;
+  font-style: italic;
+  color: hsl(var(--foreground));
+  border-left-width: 0.25rem;
+  border-left-color: hsl(var(--border));
+  quotes: "\201C""\201D""\2018""\2019";
+  margin-top: 1.6rem;
+  margin-bottom: 1.6rem;
+  padding-left: 1rem;
+}
